@@ -1,0 +1,19 @@
+{
+  "name": "pos-ui-engineer",
+  "version": "1.0.0",
+  "description": "Claude Agent for POS UI engineering - builds and reviews Shopify POS UI extensions",
+  "type": "module",
+  "main": "dist/agent.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/agent.js",
+    "dev": "npx tsx src/agent.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
